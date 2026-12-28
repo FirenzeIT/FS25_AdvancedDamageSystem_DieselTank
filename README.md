@@ -6,6 +6,10 @@ Farm diesel tank to work with ADS, with a filler nozzle and uses ADS diesel fill
 You can refill the tank by ordering a delivery, for a charge, with Left Shift + O, or overload from a diesel tanker as you would in the past.
 Note: ADS requires the engine to be off in order to fill a vehicle
 
+Known issues:
+- 3 digit display maxes out at 999 on the larger tanks - tbc rejig the display to 4 and 5 digits on the larger tanks
+- The ADS refuelling overlay says 'Field Service Station' - need to adjust this to 'Diesel Tank'
+- Untested with Red Diesel mod.
 
 Roadmap
 This is a tiny little mod so I don't expect to do much but I am doing:

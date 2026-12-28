@@ -3,7 +3,7 @@ Farm diesel tank to work with ADS, with a filler nozzle and uses ADS diesel fill
 
 2.1.0.0 current version.
 
-You can refill the tank by ordering a delivery, for a charge, with Left Shift + O, or overload from a diesel tanker as you would in the past.
+You can refill the tank by ordering a delivery, for a charge, with `Left Shift + O`, or overload from a diesel tanker.
 Note: ADS requires the engine to be off in order to fill a vehicle
 
 **Known issues:**

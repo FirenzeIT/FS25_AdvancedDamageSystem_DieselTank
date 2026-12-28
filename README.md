@@ -1,10 +1,13 @@
 # FS25_AdvancedDamageSystem_DieselTank
-Farm diesel tank to work with ADS, with a filler nozzle and uses ADS diesel fill points to fill your vehicles in a more realistic way
+Farm diesel tanks to work with ADS, with a filler nozzle and uses ADS diesel fill points to fill your vehicles in a more realistic way
 
-2.1.0.0 current version.
+**Usage:**
+1. 3 size tanks, 950l, 3,800l, and 20,000l, all available from the Containers section in the build menu.
+2. You can refill the tank by ordering a delivery, for a charge, with `Left Shift + O`, or overload from a diesel tanker.
+3. Just take the nozzle and fill your vehicles. (Note: ADS requires the engine to be off in order to fill a vehicle)
+4. Do be sure to adjust the fill point locations from the ADS vehicle settings menu for better accuracy.
 
-You can refill the tank by ordering a delivery, for a charge, with `Left Shift + O`, or overload from a diesel tanker.
-Note: ADS requires the engine to be off in order to fill a vehicle
+
 
 **Known issues:**
 - 3 digit display maxes out at 999 on the larger tanks - tbc rejig the display to 4 and 5 digits on the larger tanks
@@ -19,9 +22,6 @@ This is a tiny little mod so I don't expect to do much but I am doing:
 
 Built with AdvancedDamageSystem, find it here: https://github.com/id577/FS25_AdvancedDamageSystem
 
-950 litre, 3800 litre, and 20,000 litre tanks. Find them in Containers
 <img width="2233" height="1151" alt="image" src="https://github.com/user-attachments/assets/bbc3cc32-947f-4b7d-834f-feefb1569244" />
-
-
 <img width="1545" height="1156" alt="image" src="https://github.com/user-attachments/assets/f5389b3d-4174-4d3e-81bc-439402f82de8" />
 <img width="1310" height="1200" alt="image" src="https://github.com/user-attachments/assets/6cb4f245-5255-485b-b499-df6a6e120655" />

@@ -8,7 +8,7 @@ There are three sizes: 950 l, 3,800 l and 20,000 l. The display on each pump sho
 
 You'll need [Advanced Damage System](https://github.com/id577/FS25_AdvancedDamageSystem) 0.13.5.0 or newer, as the tanks won't work without it.
 
-Download the zip from the [releases page](https://github.com/stevetz/FS25_AdvancedDamageSystem_DieselTank/releases) and put it in your mods folder. Leave it zipped.
+Download the zip from the [releases page](https://github.com/stevetz/FS25_AdvancedDamageSystem_DieselTank/releases) and put it in your mods folder. If you're new to installing mods, Scroft has a good recent video on [how to download and install them](https://www.youtube.com/watch?v=dCNtul9L4tY), including from GitHub.
 
 You'll find the tanks in the build menu under Buildings, then Containers.
 

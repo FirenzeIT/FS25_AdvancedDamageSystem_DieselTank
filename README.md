@@ -43,6 +43,8 @@ This is a tiny little mod, so I'm not planning anything huge, but I'd like to ad
 
 Built to work with [Advanced Damage System](https://github.com/id577/FS25_AdvancedDamageSystem) by id577.
 
+I used Claude to help build this mod.
+
 <img width="2233" height="1151" alt="image" src="https://github.com/user-attachments/assets/bbc3cc32-947f-4b7d-834f-feefb1569244" />
 <img width="1545" height="1156" alt="image" src="https://github.com/user-attachments/assets/f5389b3d-4174-4d3e-81bc-439402f82de8" />
 <img width="1310" height="1200" alt="image" src="https://github.com/user-attachments/assets/6cb4f245-5255-485b-b499-df6a6e120655" />

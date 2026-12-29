@@ -1,25 +1,47 @@
-# FS25_AdvancedDamageSystem_DieselTank
-Farm diesel tanks to work with ADS, with a filler nozzle and uses ADS diesel fill points to fill your vehicles in a more realistic way
+# ADS Diesel Tanks for Farming Simulator 25
 
-**Usage:**
-1. 3 size tanks, 950l, 3,800l, and 20,000l, all available from the Containers section in the build menu.
-2. You can refill the tank by ordering a delivery, for a charge, with `Left Shift + O`, or overload from a diesel tanker.
-3. Just take the nozzle and fill your vehicles. (Note: ADS requires the engine to be off in order to fill a vehicle)
-4. Do be sure to adjust the fill point locations from the ADS vehicle settings menu for better accuracy.
+Farm diesel tanks that work with id577's Advanced Damage System (ADS). Take the nozzle off the pump, pull the hose over to your machine and fill it at its actual filler, rather than parking next to a tank and holding a button.
 
+There are three sizes: 950 l, 3,800 l and 20,000 l. The display on each pump shows how much diesel is left in the tank.
 
+## Installing
 
-**Known issues:**
-- 3 digit display maxes out at 999 on the larger tanks - tbc rejig the display to 4 and 5 digits on the larger tanks
-- Untested with Red Diesel mod.
+You'll need [Advanced Damage System](https://github.com/id577/FS25_AdvancedDamageSystem) 0.13.5.0 or newer, as the tanks won't work without it.
 
-**Roadmap**
-This is a tiny little mod so I don't expect to do much but I am doing:
-- SPS fill port, to use with Oscar Mods' Slurry Pipe System mod ecosystem
-- snow?
-- colour options?
+Download the zip from the [releases page](https://github.com/stevetz/FS25_AdvancedDamageSystem_DieselTank/releases) and put it in your mods folder. Leave it zipped.
 
-Built with AdvancedDamageSystem, find it here: https://github.com/id577/FS25_AdvancedDamageSystem
+You'll find the tanks in the build menu under Buildings, then Containers.
+
+## Filling a vehicle
+
+Switch the engine off first, as ADS won't let you refuel with it running. Then take the nozzle from the pump, walk it over to the vehicle's filler and fill up. Hang the nozzle back on the pump when you're done.
+
+If the fill point is in an odd place on one of your vehicles, you can move it in the ADS vehicle settings menu. It's worth doing, as it makes the whole thing feel a lot better.
+
+## Refilling the tank
+
+There are three ways to do it:
+
+- **Order a delivery.** Stand by the tank and press `Left Shift + O`. You pay for the diesel plus a delivery fee, and it turns up a few in-game hours later.
+- **Use a tanker.** Pull up alongside with a diesel trailer and unload into the tank as normal.
+- **Use a canister.** Carry an ADS diesel canister to the tank, aim at the yellow filler cap and pour it in. The cap is on top of the two smaller tanks, and on the pipe next to the pump on the 20,000 l one.
+
+## Known issues
+
+- I haven't tested it with the Red Diesel mod.
+- The small readout on the nozzle itself only goes up to 999. That part belongs to ADS, so I can't change it from here.
+
+## What's next
+
+This is a tiny little mod, so I'm not planning anything huge, but I'd like to add:
+
+- A fill port for Oscar Mods' Slurry Pipe System
+- Snow, maybe
+- Colour options, maybe
+
+## Credits
+
+Built to work with [Advanced Damage System](https://github.com/id577/FS25_AdvancedDamageSystem) by id577.
 
 <img width="2233" height="1151" alt="image" src="https://github.com/user-attachments/assets/bbc3cc32-947f-4b7d-834f-feefb1569244" />
 <img width="1545" height="1156" alt="image" src="https://github.com/user-attachments/assets/f5389b3d-4174-4d3e-81bc-439402f82de8" />

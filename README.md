@@ -24,12 +24,12 @@ There are three ways to do it:
 
 - **Order a delivery.** Stand by the tank and press `Left Shift + O`. You pay for the diesel plus a delivery fee, and it turns up a few in-game hours later.
 - **Use a tanker.** Pull up alongside with a diesel trailer and unload into the tank as normal.
-- **Use a canister.** Carry an ADS diesel canister to the tank, aim at the yellow filler cap and pour it in. The cap is on top of the two smaller tanks, and on the pipe next to the pump on the 20,000 l one.
+- **Use a diesel can.** Carry an ADS FC20 Diesel Can to the tank, aim at the yellow filler cap and pour it in. The cap is on top of the two smaller tanks, and on the pipe next to the pump on the 20,000 l one.
 
 ## Known issues
 
 - I haven't tested it with the Red Diesel mod.
-- The small readout on the nozzle itself only goes up to 999. That part belongs to ADS, so I can't change it from here.
+- The small readout on the nozzle itself only goes up to 999. That part belongs to ADS rather than this mod.
 
 ## What's next
 

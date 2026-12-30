@@ -16,4 +16,4 @@
 - Added 3,800 l and 20,000 l tanks
 
 ## 2.0.0.1
-- First release
+- First public release

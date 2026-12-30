@@ -26,9 +26,20 @@ There are three ways to do it:
 - **Use a tanker.** Pull up alongside with a diesel trailer and unload into the tank as normal.
 - **Use a diesel can.** Carry an ADS FC20 Diesel Can to the tank, aim at the yellow filler cap and pour it in. The cap is on top of the two smaller tanks, and on the pipe next to the pump on the 20,000 l one.
 
+## Red diesel
+
+From version 2.2.0.0, the tanks work with [Red Diesel](https://thecmmfarmer.itch.io/red-diesel) by The CMM Farmer. You don't need it, but if you have it installed, each tank can hold either red or normal diesel, one at a time.
+
+An empty tank offers red first when you order. Press `Left Shift + I` to switch to the other fuel. Red costs whatever you've set in the Red Diesel settings, plus the usual delivery fee.
+
+You can also swap a tank from one fuel to the other by ordering the one you want. Whatever is left in the tank gets pumped out and you don't get any money back for it, so it's best done when it's nearly empty. The game tells you how much you'd lose before you confirm.
+
+If you remove Red Diesel later, any red in the tanks turns into normal diesel.
+
 ## Known issues
 
-- I haven't tested it with the Red Diesel mod.
+- Red Diesel's IBC can't be emptied into these tanks or filled from them. It only works with tanks that Red Diesel manages itself.
+- The ADS FC20 Diesel Can only carries normal diesel, so you can't pour it into a tank holding red.
 - The small readout on the nozzle itself only goes up to 999. That part belongs to ADS rather than this mod.
 
 ## What's next
@@ -42,6 +53,8 @@ This is a tiny little mod, so I'm not planning anything huge, but I'd like to ad
 ## Credits
 
 Built to work with [Advanced Damage System](https://github.com/id577/FS25_AdvancedDamageSystem) by id577.
+
+Red diesel support is for [Red Diesel](https://thecmmfarmer.itch.io/red-diesel) by The CMM Farmer.
 
 I used Claude to help build this mod.
 
